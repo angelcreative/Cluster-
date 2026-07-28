@@ -1,0 +1,6 @@
+{
+  "name": "Audience Network Cluster Chart",
+  "description": "Interactive, highly customizable network cluster chart generator with dynamic data injection, segment badges, force simulation, and node details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
